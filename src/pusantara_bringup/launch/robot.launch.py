@@ -1,3 +1,5 @@
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
 from launch import LaunchDescription
 from launch_ros.actions import Node
 
@@ -21,7 +23,11 @@ def generate_launch_description():
     )
 
     return LaunchDescription([
-
+                             DeclareLaunchArgument(
+                             'cmd_vel_topic',
+                             default_value='/cmd_vel',
+                             description='Twist topic consumed by cmd_vel_bridge'
+    ),
         ##################################################
         # LiDAR Driver
         ##################################################
@@ -81,7 +87,10 @@ def generate_launch_description():
             package='cmd_vel_bridge',
             executable='cmd_vel_to_robot_command',
             name='cmd_vel_bridge',
-            output='screen'
+            output='screen',
+            parameters=[{
+            'cmd_vel_topic': LaunchConfiguration('cmd_vel_topic')
+          }]
         ),
 
 

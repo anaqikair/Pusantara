@@ -66,40 +66,8 @@ class TTSNode(Node):
     # ==================================
 
     def detect_language(self, text):
-
-        text = text.lower()
-
-        malay_keywords = [
-            "selamat",
-            "muzium",
-            "warisan",
-            "budaya",
-            "sejarah",
-            "melaka",
-            "terima kasih",
-            "sila",
-            "anda",
-            "bangunan",
-            "tradisional",
-            "kesultanan",
-            "malaysia"
-        ]
-
-        score = 0
-
-        for word in malay_keywords:
-            if word in text:
-                score += 1
-
-        if score >= 2:
-            return "ms"
-
+        # Pusantara speaks English only.
         return "en"
-
-    # ==================================
-    # ROS Callback
-    # ==================================
-
     def speak_callback(self, msg):
 
         text = msg.data.strip()

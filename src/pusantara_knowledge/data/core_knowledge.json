@@ -1,0 +1,708 @@
+[
+  {
+    "id": "MY-HERITAGE-001",
+    "domain": "cultural_heritage",
+    "title": "Cultural heritage under Malaysia's National Heritage Act 2005",
+    "summary": "Malaysia's National Heritage Act 2005 describes cultural heritage as including tangible or intangible cultural property, structures or artefacts relevant to the historical or contemporary way of life of Malaysians; the Act's definition excludes natural heritage.",
+    "facts": [
+      "The National Heritage Act 2005 (Act 645) defines cultural heritage to include tangible or intangible cultural property, structures or artefacts relevant to the historical or contemporary way of life of Malaysians.",
+      "The Act's definition of cultural heritage excludes natural heritage.",
+      "The Act recognizes that cultural heritage can relate to the heritage of Malaysia or to the heritage of a Malaysian community."
+    ],
+    "aliases": [
+      "meaning of cultural heritage",
+      "heritage definition",
+      "Act 645"
+    ],
+    "keywords": [
+      "Malaysia",
+      "law",
+      "tangible",
+      "intangible",
+      "heritage",
+      "definition"
+    ],
+    "source_ids": [
+      "SRC-ACT645"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-HERITAGE-002",
+    "domain": "cultural_heritage",
+    "title": "Tangible cultural heritage",
+    "summary": "Under the National Heritage Act 2005, tangible cultural heritage includes areas, monuments and buildings.",
+    "facts": [
+      "The National Heritage Act 2005 states that tangible cultural heritage includes an area, monument and building."
+    ],
+    "aliases": [
+      "physical heritage",
+      "monuments",
+      "historic buildings"
+    ],
+    "keywords": [
+      "tangible",
+      "building",
+      "monument",
+      "area",
+      "physical"
+    ],
+    "source_ids": [
+      "SRC-ACT645"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-HERITAGE-003",
+    "domain": "cultural_heritage",
+    "title": "Intangible cultural heritage",
+    "summary": "Malaysia's National Heritage Act 2005 includes expressions, languages, sayings, oral traditions, poetry, music, dance, theatre and martial arts within intangible cultural heritage.",
+    "facts": [
+      "The National Heritage Act 2005 includes expressions, languages, sayings and oral traditions within intangible cultural heritage.",
+      "The Act also includes poetry, music, songs, dance, theatrical performances and martial arts."
+    ],
+    "aliases": [
+      "living heritage",
+      "oral traditions",
+      "intangible heritage"
+    ],
+    "keywords": [
+      "language",
+      "poetry",
+      "music",
+      "dance",
+      "theatre",
+      "martial arts",
+      "tradition"
+    ],
+    "source_ids": [
+      "SRC-ACT645"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-HISTORY-001",
+    "domain": "history",
+    "title": "Independence of the Federation of Malaya",
+    "summary": "The Federation of Malaya became independent on 31 August 1957.",
+    "facts": [
+      "The Federation of Malaya became independent on 31 August 1957.",
+      "The Government of Malaysia's historical account identifies Tunku Abdul Rahman Putra Al-Haj as a central figure in the independence process."
+    ],
+    "aliases": [
+      "Merdeka",
+      "Malayan independence",
+      "31 August 1957"
+    ],
+    "keywords": [
+      "independence",
+      "Merdeka",
+      "Tunku Abdul Rahman",
+      "1957",
+      "history"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-HISTORY"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-HISTORY-002",
+    "domain": "history",
+    "title": "Formation of Malaysia",
+    "summary": "Malaysia was formed on 16 September 1963.",
+    "facts": [
+      "Malaysia was formed on 16 September 1963.",
+      "The Government of Malaysia's historical account describes the formation process involving the Federation of Malaya, Sabah, Sarawak and Singapore; Brunei did not join the formation."
+    ],
+    "aliases": [
+      "Malaysia Day",
+      "16 September 1963",
+      "formation of Malaysia"
+    ],
+    "keywords": [
+      "Malaysia Day",
+      "formation",
+      "Sabah",
+      "Sarawak",
+      "Singapore",
+      "1963"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-HISTORY"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-UNESCO-001",
+    "domain": "places_and_tourism",
+    "title": "Malaysia's UNESCO World Heritage properties",
+    "summary": "UNESCO lists six World Heritage properties in Malaysia: four cultural and two natural properties.",
+    "facts": [
+      "UNESCO lists six World Heritage properties in Malaysia.",
+      "The four cultural properties are Melaka and George Town (2008), Archaeological Heritage of the Lenggong Valley (2012), The Archaeological Heritage of Niah National Park's Caves Complex (2024), and Forest Research Institute Malaysia Forest Park Selangor (2025).",
+      "The two natural properties are Gunung Mulu National Park (2000) and Kinabalu Park (2000)."
+    ],
+    "aliases": [
+      "UNESCO sites in Malaysia",
+      "World Heritage List",
+      "Malaysian World Heritage"
+    ],
+    "keywords": [
+      "UNESCO",
+      "world heritage",
+      "cultural",
+      "natural",
+      "Melaka",
+      "George Town",
+      "Lenggong",
+      "Niah",
+      "FRIM",
+      "Mulu",
+      "Kinabalu"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-MY"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-UNESCO-002",
+    "domain": "history",
+    "title": "Melaka and George Town as historic trading cities",
+    "summary": "UNESCO describes Melaka and George Town as historic cities shaped by more than 500 years of trade and cultural exchange between East and West in the Straits of Malacca.",
+    "facts": [
+      "UNESCO says Melaka and George Town developed over 500 years of trading and cultural exchanges between East and West in the Straits of Malacca.",
+      "UNESCO describes Melaka as demonstrating history originating in the fifteenth-century Malay Sultanate and the Portuguese and Dutch periods beginning in the early sixteenth century.",
+      "UNESCO describes George Town as representing the British era from the end of the eighteenth century.",
+      "UNESCO identifies the two cities as having a multicultural heritage that is both tangible and intangible."
+    ],
+    "aliases": [
+      "Melaka history",
+      "George Town history",
+      "Straits of Malacca trading cities"
+    ],
+    "keywords": [
+      "UNESCO",
+      "trade",
+      "cultural exchange",
+      "Malay Sultanate",
+      "Portuguese",
+      "Dutch",
+      "British",
+      "Penang"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-MELAKA"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-001",
+    "domain": "malaysia_fundamentals",
+    "title": "Malaysia: country overview and geographic location",
+    "summary": "Malaysia is a federal country in Southeast Asia, made up of two main regions separated by the South China Sea: Peninsular Malaysia and East Malaysia on northern Borneo. The official government portal gives its area as 330,534 square kilometres and places it near the Equator.",
+    "facts": [
+      "Malaysia is a federal country located in Southeast Asia.",
+      "Malaysia has two main geographical regions: Peninsular Malaysia and East Malaysia, on the northern part of the island of Borneo.",
+      "The South China Sea separates Peninsular Malaysia from East Malaysia.",
+      "Peninsular Malaysia borders Thailand to the north and Singapore to the south.",
+      "East Malaysia borders Indonesia to the south and Brunei to the north.",
+      "The MyGovernment portal gives Malaysia's area as 330,534 square kilometres.",
+      "The official portal places Malaysia near the Equator, approximately between 1 and 7 degrees north latitude and 100 and 119 degrees east longitude."
+    ],
+    "aliases": [
+      "where is Malaysia",
+      "Malaysia location",
+      "Malaysia geography",
+      "country profile",
+      "Peninsular Malaysia and East Malaysia",
+      "West Malaysia and Borneo"
+    ],
+    "keywords": [
+      "Southeast Asia",
+      "South China Sea",
+      "Borneo",
+      "Thailand",
+      "Singapore",
+      "Indonesia",
+      "Brunei",
+      "Equator",
+      "area",
+      "geography"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-LOCATION"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-002",
+    "domain": "malaysia_fundamentals",
+    "title": "The two regions of Malaysia",
+    "summary": "Malaysia's two main regions are Peninsular Malaysia and East Malaysia. They are geographically separated by the South China Sea and have different neighbouring countries and state groupings.",
+    "facts": [
+      "Peninsular Malaysia is the part of Malaysia connected by land to Thailand and separated from Singapore by the Johor Strait.",
+      "Peninsular Malaysia contains 11 states and two federal territories: Kuala Lumpur and Putrajaya.",
+      "East Malaysia is on the island of Borneo and comprises the states of Sabah and Sarawak and the Federal Territory of Labuan.",
+      "East Malaysia shares land borders with Brunei and Indonesia.",
+      "The South China Sea lies between Peninsular Malaysia and East Malaysia."
+    ],
+    "aliases": [
+      "difference between East and West Malaysia",
+      "Peninsular Malaysia",
+      "Malaysia on Borneo",
+      "Sabah Sarawak Labuan",
+      "two parts of Malaysia"
+    ],
+    "keywords": [
+      "Peninsular",
+      "East Malaysia",
+      "West Malaysia",
+      "Borneo",
+      "Sabah",
+      "Sarawak",
+      "Labuan",
+      "Kuala Lumpur",
+      "Putrajaya"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-LOCATION",
+      "SRC-MYGOV-STATES"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-003",
+    "domain": "malaysia_fundamentals",
+    "title": "Malaysia's 13 states and three federal territories",
+    "summary": "Malaysia is made up of 13 states and three federal territories. Eleven states and two federal territories are in Peninsular Malaysia; Sabah, Sarawak and Labuan are in East Malaysia.",
+    "facts": [
+      "The 13 states are Johor, Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Pulau Pinang, Perak, Perlis, Selangor, Terengganu, Sabah and Sarawak.",
+      "The three federal territories are Kuala Lumpur, Putrajaya and Labuan.",
+      "Peninsular Malaysia has 11 states and the federal territories of Kuala Lumpur and Putrajaya.",
+      "East Malaysia has the states of Sabah and Sarawak and the Federal Territory of Labuan.",
+      "A federal territory is not one of the 13 states."
+    ],
+    "aliases": [
+      "list of Malaysian states",
+      "how many states in Malaysia",
+      "Malaysia federal territories",
+      "13 states 3 federal territories",
+      "states and territories by region"
+    ],
+    "keywords": [
+      "Johor",
+      "Kedah",
+      "Kelantan",
+      "Melaka",
+      "Negeri Sembilan",
+      "Pahang",
+      "Penang",
+      "Pulau Pinang",
+      "Perak",
+      "Perlis",
+      "Selangor",
+      "Terengganu",
+      "Sabah",
+      "Sarawak",
+      "Kuala Lumpur",
+      "Putrajaya",
+      "Labuan"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-STATES",
+      "SRC-MYGOV-FLAG"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-004",
+    "domain": "malaysia_fundamentals",
+    "title": "Malaysia's tropical equatorial climate",
+    "summary": "Malaysia has a tropical equatorial climate characterized by generally uniform temperatures, high humidity and abundant rainfall. Seasonal monsoon winds and local geography influence where and when heavier rain occurs.",
+    "facts": [
+      "METMalaysia describes Malaysia's climate as having uniform temperatures, high humidity and copious rainfall.",
+      "Malaysia is situated in the equatorial doldrum area and generally experiences light winds.",
+      "The northeast monsoon can bring heavy rain to exposed areas, including the east coast of Peninsular Malaysia, western Sarawak and the northeast coast of Sabah.",
+      "Rainfall patterns vary by season and by local topography; sheltered inland areas can be less affected by monsoon rain than exposed coastal areas."
+    ],
+    "aliases": [
+      "weather in Malaysia",
+      "Malaysia climate",
+      "why Malaysia is hot and humid",
+      "monsoon seasons",
+      "tropical climate"
+    ],
+    "keywords": [
+      "equatorial",
+      "tropical",
+      "temperature",
+      "humidity",
+      "rainfall",
+      "northeast monsoon",
+      "weather",
+      "climate"
+    ],
+    "source_ids": [
+      "SRC-MET-CLIMATE"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-005",
+    "domain": "malaysia_fundamentals",
+    "title": "Malaysia's system of government",
+    "summary": "Malaysia practices parliamentary democracy under a constitutional monarchy. The Yang di-Pertuan Agong is the Head of State, and government powers are divided among the executive, judiciary and legislature at federal and state levels.",
+    "facts": [
+      "Malaysia practices a Parliamentary Democracy system under a Constitutional Monarchy.",
+      "The Yang di-Pertuan Agong is the Head of State.",
+      "The three branches of government are the executive, judicial and legislative powers.",
+      "The division of government powers operates at both federal and state levels."
+    ],
+    "aliases": [
+      "how Malaysia is governed",
+      "political system of Malaysia",
+      "constitutional monarchy",
+      "parliamentary democracy",
+      "Yang di-Pertuan Agong"
+    ],
+    "keywords": [
+      "government",
+      "king",
+      "Agong",
+      "parliament",
+      "constitution",
+      "executive",
+      "judiciary",
+      "legislature",
+      "federal",
+      "state"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-GOVSYSTEM"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-006",
+    "domain": "malaysia_fundamentals",
+    "title": "Malay language as Malaysia's national and official language",
+    "summary": "Malay, also known as Bahasa Melayu or Bahasa Malaysia, is Malaysia's national and official language under Article 152 of the Federal Constitution. Other languages are also used by communities across the country, and English is important in commerce and industry.",
+    "facts": [
+      "Article 152 of the Federal Constitution establishes Malay as the national language.",
+      "The National Language Act 1967 strengthened the position of Malay as the official language.",
+      "The MyGovernment portal notes that communities also use other languages, including Mandarin and Tamil.",
+      "The same government source notes that English remains important in trade and industry."
+    ],
+    "aliases": [
+      "official language of Malaysia",
+      "national language",
+      "Bahasa Melayu",
+      "Bahasa Malaysia",
+      "languages spoken in Malaysia",
+      "does Malaysia speak English"
+    ],
+    "keywords": [
+      "Malay",
+      "Bahasa Melayu",
+      "Bahasa Malaysia",
+      "Mandarin",
+      "Tamil",
+      "English",
+      "language",
+      "Article 152"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-LANGUAGE"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-007",
+    "domain": "malaysia_fundamentals",
+    "title": "Religion and freedom of religion in Malaysia",
+    "summary": "Article 3 of the Federal Constitution states that Islam is the religion of the Federation. Article 11 addresses the right to profess and practise religion, subject to the Constitution's provisions.",
+    "facts": [
+      "Article 3 of the Federal Constitution states that Islam is the religion of the Federation.",
+      "Article 3 also states that other religions may be practised in peace and harmony in any part of the Federation.",
+      "Article 11 provides that every person has the right to profess and practise their religion, subject to the provisions of the Constitution.",
+      "Malaysia is home to people with different religious beliefs; explanations should avoid implying that all Malaysians share one religion."
+    ],
+    "aliases": [
+      "official religion of Malaysia",
+      "religions in Malaysia",
+      "Islam in Malaysia",
+      "freedom of religion",
+      "Article 3",
+      "Article 11"
+    ],
+    "keywords": [
+      "Islam",
+      "religion",
+      "Buddhism",
+      "Christianity",
+      "Hinduism",
+      "belief",
+      "Federal Constitution",
+      "Article 3",
+      "Article 11"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-RELIGION"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-008",
+    "domain": "people_and_communities",
+    "title": "Malaysia's population: 2026 estimate",
+    "summary": "DOSM's 2026 mid-year estimate places Malaysia's population at 34.4 million, including approximately 31.0 million citizens and 3.4 million non-citizens. The estimate is preliminary and should always be presented with its reference year.",
+    "facts": [
+      "DOSM estimated Malaysia's total population at 34.4 million in 2026, compared with 34.2 million in 2025.",
+      "The 2026 estimate comprised approximately 31.0 million citizens (90.2 per cent) and 3.4 million non-citizens (9.8 per cent).",
+      "DOSM labels the 2026 estimate as preliminary and bases the mid-year estimates on the 2020 Population and Housing Census.",
+      "Population estimates change over time; Pusantara should state the year and identify the figure as an estimate rather than presenting it as an exact live count."
+    ],
+    "aliases": [
+      "how many people live in Malaysia",
+      "Malaysia population",
+      "population of Malaysia 2026",
+      "Malaysian population size",
+      "citizens and non-citizens"
+    ],
+    "keywords": [
+      "population",
+      "34.4 million",
+      "2026",
+      "DOSM",
+      "citizens",
+      "non-citizens",
+      "demographics",
+      "estimate"
+    ],
+    "source_ids": [
+      "SRC-DOSM-POP2026"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-009",
+    "domain": "people_and_communities",
+    "title": "Ethnic composition of Malaysia's citizen population",
+    "summary": "In DOSM's preliminary 2026 estimate, Bumiputera made up 70.7 per cent of citizens, followed by Chinese citizens at 22.0 per cent, Indian citizens at 6.5 per cent and other citizens at 0.8 per cent. DOSM separately reports Malay and other Bumiputera shares within the Bumiputera category.",
+    "facts": [
+      "DOSM's preliminary 2026 estimate reports the citizen population as 70.7 per cent Bumiputera, 22.0 per cent Chinese, 6.5 per cent Indian and 0.8 per cent Others.",
+      "Within the citizen population, DOSM reports 58.4 per cent Malay and 12.3 per cent Other Bumiputera in 2026.",
+      "These ethnic percentages refer to citizens, not to the entire population including non-citizens.",
+      "Bumiputera is a broad statistical category in this DOSM release that is shown as comprising Malay and Other Bumiputera; it should not be treated as a single culture or language group.",
+      "Malaysia's communities are internally diverse, and no individual should be assumed to follow a particular language, religion or custom solely because of an ethnic label."
+    ],
+    "aliases": [
+      "ethnic groups in Malaysia",
+      "Malaysia ethnic breakdown",
+      "Bumiputera Chinese Indian population",
+      "Malay Chinese Indian communities",
+      "Malaysia demographics by ethnicity"
+    ],
+    "keywords": [
+      "Bumiputera",
+      "Malay",
+      "Other Bumiputera",
+      "Chinese",
+      "Indian",
+      "Others",
+      "ethnicity",
+      "citizens",
+      "DOSM",
+      "2026"
+    ],
+    "source_ids": [
+      "SRC-DOSM-POP2026"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-010",
+    "domain": "national_identity",
+    "title": "The Malaysian flag: Jalur Gemilang",
+    "summary": "Malaysia's national flag is known as Jalur Gemilang. It has 14 alternating red and white horizontal stripes, representing the 13 states and the Federal Government, alongside a blue canton with a yellow crescent and star.",
+    "facts": [
+      "The national flag of Malaysia is known as Jalur Gemilang.",
+      "The flag has 14 horizontal red and white stripes of equal width.",
+      "The 14 stripes represent the 13 states and the Federal Government.",
+      "The flag also features a blue field with a yellow crescent and star.",
+      "The flag's 14 stripes do not mean Malaysia has 14 states; Malaysia has 13 states and three federal territories."
+    ],
+    "aliases": [
+      "Jalur Gemilang",
+      "Malaysian flag",
+      "meaning of Malaysia flag",
+      "14 stripes Malaysia",
+      "national flag"
+    ],
+    "keywords": [
+      "flag",
+      "Jalur Gemilang",
+      "red",
+      "white",
+      "blue",
+      "yellow",
+      "crescent",
+      "star",
+      "states",
+      "federal government"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-FLAG"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-011",
+    "domain": "national_identity",
+    "title": "Rukun Negara: Malaysia's five national principles",
+    "summary": "Rukun Negara is Malaysia's national philosophy, proclaimed on 31 August 1970 with the aim of strengthening national unity. It sets out social objectives and five principles intended to guide civic life.",
+    "facts": [
+      "Rukun Negara was proclaimed on 31 August 1970.",
+      "The government portal explains that Rukun Negara was introduced following the events of 13 May 1969, with the main objective of strengthening unity.",
+      "Its five principles are: Belief in God; Loyalty to King and Country; Supremacy of the Constitution; Rule of Law; and Courtesy and Morality.",
+      "Its stated social objectives include closer unity, a democratic way of life, a just society, a liberal attitude towards diverse cultural traditions, and a progressive society using modern science and technology."
+    ],
+    "aliases": [
+      "five principles of Malaysia",
+      "Rukun Negara meaning",
+      "national principles",
+      "Malaysia national philosophy",
+      "five pillars"
+    ],
+    "keywords": [
+      "Rukun Negara",
+      "unity",
+      "Belief in God",
+      "Loyalty to King and Country",
+      "Supremacy of the Constitution",
+      "Rule of Law",
+      "Courtesy and Morality",
+      "national identity"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-RUKUN"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-012",
+    "domain": "national_identity",
+    "title": "Malaysia's national flower: hibiscus (Bunga Raya)",
+    "summary": "Malaysia's national flower is the hibiscus, known locally as Bunga Raya and scientifically as Hibiscus rosa-sinensis. It was declared the national flower on 28 July 1960.",
+    "facts": [
+      "Malaysia's national flower is the hibiscus, Hibiscus rosa-sinensis, commonly called Bunga Raya.",
+      "The hibiscus was declared Malaysia's national flower on 28 July 1960 by Prime Minister Tunku Abdul Rahman Putra Al-Haj.",
+      "The selection process considered several proposed flowers and included public preference from different regions."
+    ],
+    "aliases": [
+      "Bunga Raya",
+      "Malaysia national flower",
+      "hibiscus",
+      "Hibiscus rosa-sinensis",
+      "national flower of Malaysia"
+    ],
+    "keywords": [
+      "flower",
+      "hibiscus",
+      "Bunga Raya",
+      "national symbol",
+      "1960",
+      "Tunku Abdul Rahman"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-FLOWER"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-013",
+    "domain": "malaysia_fundamentals",
+    "title": "Malaysia's currency: the ringgit",
+    "summary": "Malaysia's currency is the Malaysian ringgit, with the international currency code MYR and the common symbol RM. One ringgit is divided into 100 sen.",
+    "facts": [
+      "The Malaysian ringgit is the currency of Malaysia and its currency code is MYR.",
+      "The common written currency symbol is RM.",
+      "One ringgit is divided into 100 sen.",
+      "The name Ringgit was officially accepted as the proper name of the currency in August 1975; the RM symbol replaced the earlier dollar symbol in 1993."
+    ],
+    "aliases": [
+      "Malaysian money",
+      "currency of Malaysia",
+      "ringgit",
+      "MYR",
+      "RM",
+      "sen"
+    ],
+    "keywords": [
+      "currency",
+      "money",
+      "ringgit",
+      "MYR",
+      "RM",
+      "sen",
+      "banknotes",
+      "coins"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-CURRENCY"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  },
+  {
+    "id": "MY-FUND-014",
+    "domain": "national_identity",
+    "title": "Malaysia's national anthem: Negaraku",
+    "summary": "Negaraku is the national anthem of Malaysia. It was first played as the national anthem at the independence celebrations on the eve of 31 August 1957 and has remained the country's official anthem.",
+    "facts": [
+      "The national anthem of Malaysia is Negaraku.",
+      "Negaraku was played for the first time as the national anthem after midnight on the eve of 31 August 1957 at the Selangor Club Ground.",
+      "It has remained Malaysia's official national anthem since independence."
+    ],
+    "aliases": [
+      "Negaraku",
+      "Malaysia national anthem",
+      "national song",
+      "anthem of Malaysia"
+    ],
+    "keywords": [
+      "anthem",
+      "Negaraku",
+      "independence",
+      "1957",
+      "national identity",
+      "Selangor Club Ground"
+    ],
+    "source_ids": [
+      "SRC-MYGOV-ANTHEM"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-15"
+  }
+]

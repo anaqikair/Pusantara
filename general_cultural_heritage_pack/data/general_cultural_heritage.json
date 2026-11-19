@@ -1,0 +1,555 @@
+[
+  {
+    "id": "GEN-HER-001",
+    "domain": "cultural_heritage",
+    "title": "Intangible cultural heritage: meaning under UNESCO's 2003 Convention",
+    "summary": "UNESCO's 2003 Convention defines intangible cultural heritage as practices, expressions, knowledge and skills that communities recognize as part of their heritage, together with associated objects and cultural spaces.",
+    "facts": [
+      "Under UNESCO's 2003 Convention, intangible cultural heritage includes practices, representations, expressions, knowledge and skills that communities, groups and sometimes individuals recognize as part of their cultural heritage.",
+      "The definition also includes instruments, objects, artefacts and cultural spaces associated with those practices and expressions.",
+      "The Convention describes this heritage as transmitted between generations and continually recreated by communities in response to their environment, history and interaction with nature."
+    ],
+    "aliases": [
+      "meaning of intangible heritage",
+      "living heritage definition",
+      "UNESCO intangible cultural heritage definition"
+    ],
+    "keywords": [
+      "intangible",
+      "living heritage",
+      "practice",
+      "expression",
+      "knowledge",
+      "skills",
+      "community",
+      "transmission"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-002",
+    "domain": "cultural_heritage",
+    "title": "Five broad domains of intangible cultural heritage",
+    "summary": "UNESCO's 2003 Convention identifies five broad domains in which intangible cultural heritage is commonly manifested; the domains can overlap and are not intended as rigid categories.",
+    "facts": [
+      "The five broad domains are oral traditions and expressions, including language; performing arts; social practices, rituals and festive events; knowledge and practices concerning nature and the universe; and traditional craftsmanship.",
+      "One heritage element can involve more than one domain, such as a festival combining music, dance, storytelling, food and craft.",
+      "UNESCO notes that the boundaries between domains are fluid and may differ between communities."
+    ],
+    "aliases": [
+      "five domains of intangible cultural heritage",
+      "UNESCO ICH domains",
+      "categories of living heritage"
+    ],
+    "keywords": [
+      "five domains",
+      "oral traditions",
+      "language",
+      "performing arts",
+      "rituals",
+      "festivals",
+      "nature",
+      "craftsmanship"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-003",
+    "domain": "cultural_heritage",
+    "title": "Living heritage and transmission between generations",
+    "summary": "Intangible cultural heritage is living heritage: communities transmit it across generations while continuing to recreate and adapt it in changing circumstances.",
+    "facts": [
+      "UNESCO's 2003 Convention describes intangible cultural heritage as transmitted from generation to generation.",
+      "The Convention also explains that communities continually recreate this heritage in response to their environment, history and interaction with nature.",
+      "Safeguarding living heritage therefore concerns the continued practice and transmission of traditions, knowledge and skills, not only keeping old objects or recordings."
+    ],
+    "aliases": [
+      "living heritage",
+      "heritage passed down",
+      "intergenerational transmission",
+      "traditional knowledge transmission"
+    ],
+    "keywords": [
+      "living",
+      "heritage",
+      "generations",
+      "transmission",
+      "practice",
+      "recreate",
+      "traditions",
+      "skills"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-004",
+    "domain": "cultural_heritage",
+    "title": "Safeguarding intangible cultural heritage",
+    "summary": "In UNESCO's 2003 Convention, safeguarding means taking measures that help ensure intangible cultural heritage remains viable, including identification, documentation, research, preservation, promotion, transmission and revitalization.",
+    "facts": [
+      "UNESCO defines safeguarding as measures aimed at ensuring the viability of intangible cultural heritage.",
+      "The Convention lists identification, documentation, research, preservation, protection, promotion, enhancement and transmission as safeguarding measures.",
+      "Safeguarding can also include revitalizing aspects of heritage and transmitting them through formal and non-formal education."
+    ],
+    "aliases": [
+      "how to safeguard intangible heritage",
+      "protect living traditions",
+      "preserve traditional culture"
+    ],
+    "keywords": [
+      "safeguarding",
+      "protect",
+      "preserve",
+      "documentation",
+      "research",
+      "promotion",
+      "transmission",
+      "revitalization",
+      "education"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-005",
+    "domain": "cultural_heritage",
+    "title": "Community participation in safeguarding living heritage",
+    "summary": "UNESCO's 2003 Convention emphasizes the participation of the communities, groups and individuals who create, maintain and transmit intangible cultural heritage.",
+    "facts": [
+      "Article 15 asks States Parties to endeavour to ensure the widest possible participation of the communities, groups and, where appropriate, individuals concerned in safeguarding activities.",
+      "The Convention says these heritage bearers should be actively involved in the management of their intangible cultural heritage.",
+      "This places communities and practitioners at the centre of safeguarding rather than treating them only as subjects of outside documentation."
+    ],
+    "aliases": [
+      "community role in cultural preservation",
+      "who should safeguard living heritage",
+      "community-led heritage"
+    ],
+    "keywords": [
+      "community",
+      "participation",
+      "heritage bearers",
+      "practitioners",
+      "management",
+      "safeguarding",
+      "involvement"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-006",
+    "domain": "cultural_heritage",
+    "title": "Cultural identity and continuity",
+    "summary": "UNESCO's 2003 Convention explains that intangible cultural heritage can give communities a sense of identity and continuity while promoting respect for cultural diversity and human creativity.",
+    "facts": [
+      "The Convention states that intangible cultural heritage provides communities with a sense of identity and continuity.",
+      "It links this heritage with respect for cultural diversity and human creativity.",
+      "These effects are described in the Convention in relation to heritage that communities recognize and continue to recreate."
+    ],
+    "aliases": [
+      "heritage and identity",
+      "why culture matters",
+      "cultural continuity",
+      "heritage and belonging"
+    ],
+    "keywords": [
+      "identity",
+      "continuity",
+      "belonging",
+      "cultural diversity",
+      "creativity",
+      "community"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-007",
+    "domain": "cultural_heritage",
+    "title": "Oral traditions and language",
+    "summary": "Oral traditions and expressions are one of UNESCO's five broad domains of intangible cultural heritage, and language is identified as a vehicle for transmitting this heritage.",
+    "facts": [
+      "UNESCO's 2003 Convention includes oral traditions and expressions among the domains of intangible cultural heritage.",
+      "The Convention specifically identifies language as a vehicle of intangible cultural heritage.",
+      "Oral traditions can be expressed in forms such as stories, sayings and other spoken expressions, although the forms and meanings vary between communities."
+    ],
+    "aliases": [
+      "oral heritage",
+      "oral history and traditions",
+      "language as cultural heritage",
+      "storytelling traditions"
+    ],
+    "keywords": [
+      "oral",
+      "traditions",
+      "language",
+      "storytelling",
+      "sayings",
+      "expressions",
+      "spoken"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-008",
+    "domain": "cultural_heritage",
+    "title": "Performing arts as intangible cultural heritage",
+    "summary": "Performing arts are one of the five broad domains of intangible cultural heritage identified by UNESCO's 2003 Convention.",
+    "facts": [
+      "UNESCO's 2003 Convention identifies performing arts as a domain of intangible cultural heritage.",
+      "Performing arts may be connected with other heritage domains, such as oral expression, social practices, rituals and festive events.",
+      "The Convention's domain framework is inclusive, and communities may understand or classify particular performances in different ways."
+    ],
+    "aliases": [
+      "traditional performing arts",
+      "dance and music heritage",
+      "performance as living heritage"
+    ],
+    "keywords": [
+      "performing arts",
+      "dance",
+      "music",
+      "performance",
+      "theatre",
+      "song",
+      "living heritage"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-009",
+    "domain": "cultural_heritage",
+    "title": "Social practices, rituals and festive events",
+    "summary": "Social practices, rituals and festive events form one of UNESCO's five broad domains of intangible cultural heritage.",
+    "facts": [
+      "UNESCO's 2003 Convention lists social practices, rituals and festive events as a domain of intangible cultural heritage.",
+      "A festival may combine several forms of heritage, including singing, dancing, theatre, feasting, oral tradition, storytelling, craftsmanship and games.",
+      "The meaning and organization of social practices and rituals can vary between communities."
+    ],
+    "aliases": [
+      "rituals and cultural traditions",
+      "festivals as heritage",
+      "social customs and living heritage"
+    ],
+    "keywords": [
+      "social practices",
+      "rituals",
+      "festivals",
+      "celebrations",
+      "customs",
+      "feasting",
+      "community"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-010",
+    "domain": "cultural_heritage",
+    "title": "Traditional knowledge about nature and the universe",
+    "summary": "Knowledge and practices concerning nature and the universe are one of UNESCO's five broad domains of intangible cultural heritage.",
+    "facts": [
+      "UNESCO's 2003 Convention includes knowledge and practices concerning nature and the universe as a domain of intangible cultural heritage.",
+      "The Convention describes living heritage as being recreated in response to communities' environment and interaction with nature.",
+      "Specific knowledge systems and practices are associated with the communities that recognize and maintain them."
+    ],
+    "aliases": [
+      "traditional ecological knowledge",
+      "cultural knowledge of nature",
+      "indigenous knowledge and heritage"
+    ],
+    "keywords": [
+      "nature",
+      "universe",
+      "knowledge",
+      "practices",
+      "environment",
+      "traditional knowledge",
+      "community"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-011",
+    "domain": "cultural_heritage",
+    "title": "Traditional craftsmanship",
+    "summary": "Traditional craftsmanship is one of UNESCO's five broad domains of intangible cultural heritage, focusing on skills and knowledge associated with making things.",
+    "facts": [
+      "UNESCO's 2003 Convention identifies traditional craftsmanship as a domain of intangible cultural heritage.",
+      "The Convention's definition includes skills and knowledge recognized by communities as part of their cultural heritage.",
+      "Safeguarding craftsmanship can involve supporting the continued practice and transmission of skills between experienced practitioners and learners."
+    ],
+    "aliases": [
+      "traditional crafts",
+      "craft skills",
+      "heritage craftsmanship",
+      "artisan knowledge"
+    ],
+    "keywords": [
+      "craft",
+      "craftsmanship",
+      "artisan",
+      "skills",
+      "making",
+      "knowledge",
+      "transmission"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-012",
+    "domain": "cultural_heritage",
+    "title": "Tangible cultural heritage under the 1972 World Heritage Convention",
+    "summary": "The 1972 World Heritage Convention defines cultural heritage for its purposes through three categories: monuments, groups of buildings and sites that meet its stated criteria.",
+    "facts": [
+      "Article 1 of the 1972 World Heritage Convention identifies monuments, groups of buildings and sites as categories of cultural heritage for the purposes of that Convention.",
+      "The Convention's definition includes architectural works, monumental sculpture and painting, archaeological structures, inscriptions and cave dwellings within its description of monuments.",
+      "Its definition of sites includes works of people or combined works of people and nature, including archaeological sites, when they meet the Convention's stated criteria."
+    ],
+    "aliases": [
+      "physical cultural heritage",
+      "built heritage",
+      "monuments buildings and sites",
+      "UNESCO tangible heritage"
+    ],
+    "keywords": [
+      "tangible",
+      "physical",
+      "monuments",
+      "buildings",
+      "sites",
+      "architecture",
+      "archaeology",
+      "heritage"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-WHC-1972"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-013",
+    "domain": "cultural_heritage",
+    "title": "World Heritage and Outstanding Universal Value",
+    "summary": "The 1972 World Heritage Convention uses the concept of Outstanding Universal Value when defining cultural and natural heritage eligible for its World Heritage framework.",
+    "facts": [
+      "The 1972 Convention's Article 1 describes monuments, groups of buildings and sites in terms of Outstanding Universal Value under specified historical, artistic, scientific or other stated viewpoints.",
+      "The World Heritage framework is not a general label for every important heritage place; it applies through the Convention's definitions and procedures.",
+      "A place's importance to a local community and its status on the World Heritage List are related but distinct questions."
+    ],
+    "aliases": [
+      "what makes a World Heritage Site",
+      "Outstanding Universal Value meaning",
+      "UNESCO World Heritage criteria"
+    ],
+    "keywords": [
+      "World Heritage",
+      "Outstanding Universal Value",
+      "OUV",
+      "UNESCO",
+      "monument",
+      "site",
+      "criteria"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-WHC-1972"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-014",
+    "domain": "cultural_heritage",
+    "title": "Conservation of tangible cultural heritage",
+    "summary": "ICOM-CC defines conservation as measures and actions intended to safeguard tangible cultural heritage while keeping it accessible to present and future generations.",
+    "facts": [
+      "ICOM-CC defines conservation as all measures and actions aimed at safeguarding tangible cultural heritage while ensuring its accessibility to present and future generations.",
+      "ICOM-CC groups preventive conservation, remedial conservation and restoration under the broader term conservation.",
+      "ICOM-CC says conservation actions should respect the significance and physical properties of the heritage item."
+    ],
+    "aliases": [
+      "meaning of conservation",
+      "conserving artefacts",
+      "cultural heritage conservation"
+    ],
+    "keywords": [
+      "conservation",
+      "tangible",
+      "safeguard",
+      "accessibility",
+      "future generations",
+      "significance",
+      "physical properties"
+    ],
+    "source_ids": [
+      "SRC-ICOMCC-CONSERVATION-2008"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-015",
+    "domain": "cultural_heritage",
+    "title": "Preventive conservation",
+    "summary": "Preventive conservation aims to avoid or minimize future deterioration or loss by managing an item's surroundings and the conditions in which it is stored, handled or used.",
+    "facts": [
+      "ICOM-CC defines preventive conservation as measures and actions aimed at avoiding and minimizing future deterioration or loss.",
+      "These actions are generally indirect and are carried out in the context or surroundings of an item or group of items.",
+      "ICOM-CC examples include suitable registration, storage, handling, packing, transport, security, environmental management, emergency planning and public awareness."
+    ],
+    "aliases": [
+      "preventing damage to heritage",
+      "preventive care of artefacts",
+      "environmental protection of collections"
+    ],
+    "keywords": [
+      "preventive conservation",
+      "prevention",
+      "deterioration",
+      "storage",
+      "handling",
+      "humidity",
+      "light",
+      "pest control",
+      "environment"
+    ],
+    "source_ids": [
+      "SRC-ICOMCC-CONSERVATION-2008"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-016",
+    "domain": "cultural_heritage",
+    "title": "Remedial conservation",
+    "summary": "Remedial conservation involves direct actions on a heritage item to stop active damage or strengthen its structure when deterioration threatens its survival.",
+    "facts": [
+      "ICOM-CC defines remedial conservation as actions directly applied to an item or group of items to arrest current damaging processes or reinforce their structure.",
+      "ICOM-CC says such actions are used when items are fragile or deteriorating so rapidly that they could be lost in a relatively short time.",
+      "Examples in the ICOM-CC terminology include stabilizing corroded metals and consolidating mural paintings."
+    ],
+    "aliases": [
+      "stabilizing damaged artefacts",
+      "remedial conservation meaning",
+      "treating deteriorating objects"
+    ],
+    "keywords": [
+      "remedial conservation",
+      "stabilization",
+      "damage",
+      "deterioration",
+      "fragile",
+      "corrosion",
+      "consolidation"
+    ],
+    "source_ids": [
+      "SRC-ICOMCC-CONSERVATION-2008"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-017",
+    "domain": "cultural_heritage",
+    "title": "Restoration of cultural heritage objects",
+    "summary": "ICOM-CC defines restoration as direct action on a stable item to help people appreciate, understand or use it after past alteration or deterioration has affected its significance or function.",
+    "facts": [
+      "ICOM-CC defines restoration as actions directly applied to a single and stable item to facilitate its appreciation, understanding and use.",
+      "ICOM-CC says restoration is considered when an item has lost part of its significance or function through past alteration or deterioration.",
+      "The definition emphasizes respect for the original material; restoration actions often modify an item's appearance."
+    ],
+    "aliases": [
+      "restoration meaning",
+      "restoring historic objects",
+      "difference between conservation and restoration"
+    ],
+    "keywords": [
+      "restoration",
+      "stable item",
+      "original material",
+      "repair",
+      "appearance",
+      "significance",
+      "function"
+    ],
+    "source_ids": [
+      "SRC-ICOMCC-CONSERVATION-2008"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  },
+  {
+    "id": "GEN-HER-018",
+    "domain": "cultural_heritage",
+    "title": "The relationship between tangible and intangible heritage",
+    "summary": "UNESCO's 2003 Convention recognizes the close interdependence between intangible cultural heritage and tangible cultural and natural heritage.",
+    "facts": [
+      "The preamble to UNESCO's 2003 Convention recognizes the deep-seated interdependence between intangible cultural heritage and tangible cultural and natural heritage.",
+      "Intangible heritage can be associated with instruments, objects, artefacts and cultural spaces.",
+      "A place or object may therefore have physical significance as well as meaning connected with practices, skills, memories or traditions."
+    ],
+    "aliases": [
+      "how tangible and intangible heritage connect",
+      "relationship between living and physical heritage",
+      "heritage objects and traditions"
+    ],
+    "keywords": [
+      "tangible",
+      "intangible",
+      "interdependence",
+      "objects",
+      "artefacts",
+      "cultural spaces",
+      "traditions",
+      "practices"
+    ],
+    "source_ids": [
+      "SRC-UNESCO-ICH-2003"
+    ],
+    "review_status": "verified",
+    "last_reviewed": "2026-11-16"
+  }
+]

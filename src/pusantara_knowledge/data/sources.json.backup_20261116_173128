@@ -1,0 +1,130 @@
+[
+  {
+    "id": "SRC-ACT645",
+    "title": "National Heritage Act 2005 (Act 645)",
+    "publisher": "Department of National Heritage, Malaysia",
+    "url": "https://www.heritage.gov.my/en/info-jwn/policy-and-legislation.html",
+    "source_type": "official legislation",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-HISTORY",
+    "title": "Learn About Malaysia",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/learn-about-malaysia",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-UNESCO-MY",
+    "title": "Malaysia - World Heritage Convention",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/statesparties/my/",
+    "source_type": "international organization",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-UNESCO-MELAKA",
+    "title": "Melaka and George Town, Historic Cities of the Straits of Malacca",
+    "publisher": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1223",
+    "source_type": "international organization",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-LOCATION",
+    "title": "Location",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/lokasi",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-STATES",
+    "title": "States of Malaysia",
+    "publisher": "MyGovernment Portal for Non-Citizen, Government of Malaysia",
+    "url": "https://rai.malaysia.gov.my/visit",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MET-CLIMATE",
+    "title": "Malaysia's Climate",
+    "publisher": "Malaysian Meteorological Department (METMalaysia)",
+    "url": "https://www.met.gov.my/en/pendidikan/iklim-malaysia/",
+    "source_type": "official government agency",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-GOVSYSTEM",
+    "title": "Parliamentary Democracy System",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/komponen-utama-dalam-sistem-kerajaan-malaysia",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-LANGUAGE",
+    "title": "Official Language",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/bahasa-rasmi",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-RELIGION",
+    "title": "Official Religion",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/agama-rasmi",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-DOSM-POP2026",
+    "title": "Current Population Estimates, Malaysia, 2026",
+    "publisher": "Department of Statistics Malaysia (DOSM)",
+    "url": "https://www.dosm.gov.my/portal-main/release-content/current-population-estimates-2026",
+    "source_type": "official national statistics",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-FLAG",
+    "title": "Flag of Malaysia",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/flag-of-malaysia",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-RUKUN",
+    "title": "Rukun Negara (National Pillars)",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/learn-about-malaysia/rukun-negara",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-FLOWER",
+    "title": "National Flower",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/national-flower",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-CURRENCY",
+    "title": "Currency",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/currency",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  },
+  {
+    "id": "SRC-MYGOV-ANTHEM",
+    "title": "National Anthem",
+    "publisher": "MyGovernment, Government of Malaysia",
+    "url": "https://www.malaysia.gov.my/en/government/learn-about-malaysia/national-anthem",
+    "source_type": "official government portal",
+    "accessed_on": "2026-11-15"
+  }
+]

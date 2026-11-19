@@ -11,6 +11,7 @@ import subprocess
 import tempfile
 import threading
 import os
+import re
 
 
 class SpeechToTextNode(Node):
@@ -89,13 +90,17 @@ class SpeechToTextNode(Node):
                 )
 
                 segments, info = self.model.transcribe(
-                  wav_file,
-                 language="en",
-                 beam_size=5,
-                 task="transcribe",
-                 vad_filter=True,
-                 condition_on_previous_text=False,
-                 initial_prompt="This is a robot voice command system. Common  words include robot, move forward, move backward, turn left, turn right, stop, detect color, red, green, blue."
+                    wav_file,
+                    language="en",
+                    beam_size=5,
+                    task="transcribe",
+                    vad_filter=True,
+                    condition_on_previous_text=False,
+
+                    # Reject likely silence hallucinations
+                    no_speech_threshold=0.6,
+                    log_prob_threshold=-1.0,
+                    compression_ratio_threshold=2.4
                 )
 
                 text = ""
@@ -117,17 +122,23 @@ class SpeechToTextNode(Node):
                 )
 
                 if self.wake_word in text:
-
-                    command = text.replace(
-                        self.wake_word,
-                        ""
+                    command = re.sub(
+                        r"^\\s*robot\\b[\\s,.:!?-]*",
+                        "",
+                        text,
+                        count=1,
+                        flags=re.IGNORECASE
                     ).strip()
 
-                    if len(command) > 0:
+                    command = re.sub(
+                        r"^[,.:!?-]+|[,.:!?-]+$",
+                        "",
+                        command
+                    ).strip()
 
+                    if command:
                         msg = String()
                         msg.data = command
-
                         self.publisher_.publish(msg)
 
                         self.get_logger().info(
