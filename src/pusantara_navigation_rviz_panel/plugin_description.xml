@@ -1,0 +1,7 @@
+<library path="pusantara_navigation_rviz_panel">
+  <class name="pusantara_navigation_rviz_panel/PusantaraNavigationPanel"
+         type="pusantara_navigation_rviz_panel::PusantaraNavigationPanel"
+         base_class_type="rviz_common::Panel">
+    <description>Enable or disable Pusantara frontier exploration.</description>
+  </class>
+</library>
