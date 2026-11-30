@@ -1,0 +1,15 @@
+# Merge these entries into the Tools section of your RViz config.
+# Also set Global Options -> Fixed Frame to: map
+Tools:
+  - Class: rviz_default_plugins/Interact
+    Hide Inactive Objects: true
+  - Class: rviz_default_plugins/SetInitialPose
+    Topic:
+      Value: /initialpose
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Value: /goal_pose
+  - Class: rviz_default_plugins/PublishPoint
+    Single click: true
+    Topic:
+      Value: /clicked_point

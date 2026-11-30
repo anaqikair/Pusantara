@@ -1,4 +1,4 @@
-"""ROS 2 action/topic interface, isolated from the Tk event loop."""
+"""ROS 2 action and exploration interface, spun outside Tk's event loop."""
 import math
 import threading
 import rclpy
@@ -15,26 +15,30 @@ def yaw_quaternion(yaw):
 
 class NavigationRosNode(Node):
     def __init__(self):
-        super().__init__('pusantara_navigation_interface')
-        self.nav_client = ActionClient(self, NavigateToPose, 'navigate_to_pose')
-        self.exploration_pub = self.create_publisher(Bool, '/exploration/enable', 10)
-        self._goal_handle = None
-        self._lock = threading.Lock()
+        super().__init__("pusantara_navigation_interface")
+        self.nav_client = ActionClient(self, NavigateToPose, "navigate_to_pose")
+        self.exploration_pub = self.create_publisher(
+            Bool, "/exploration/enable", 10
+        )
 
-    def send_goal(self, x, y, yaw, frame='map'):
+    def send_goal(self, x, y, yaw, frame="map"):
         if not self.nav_client.wait_for_server(timeout_sec=2.0):
-            raise RuntimeError('Nav2 action server /navigate_to_pose is not available')
+            raise RuntimeError(
+                "Nav2 action server /navigate_to_pose is not available"
+            )
         goal = NavigateToPose.Goal()
         pose = PoseStamped()
         pose.header.frame_id = frame
         pose.header.stamp = self.get_clock().now().to_msg()
-        pose.pose.position.x, pose.pose.position.y = float(x), float(y)
+        pose.pose.position.x = float(x)
+        pose.pose.position.y = float(y)
         q = yaw_quaternion(float(yaw))
-        pose.pose.orientation.x, pose.pose.orientation.y = q[0], q[1]
-        pose.pose.orientation.z, pose.pose.orientation.w = q[2], q[3]
+        pose.pose.orientation.x = q[0]
+        pose.pose.orientation.y = q[1]
+        pose.pose.orientation.z = q[2]
+        pose.pose.orientation.w = q[3]
         goal.pose = pose
-        future = self.nav_client.send_goal_async(goal)
-        return future
+        return self.nav_client.send_goal_async(goal)
 
     def set_exploration(self, enabled):
         msg = Bool()
@@ -44,13 +48,19 @@ class NavigationRosNode(Node):
 
 class RosWorker:
     def __init__(self):
-        rclpy.init(args=None)
+        self._owns_context = not rclpy.ok()
+        if self._owns_context:
+            rclpy.init(args=None)
         self.node = NavigationRosNode()
-        self.executor_thread = threading.Thread(target=rclpy.spin, args=(self.node,), daemon=True)
+        self.executor_thread = threading.Thread(
+            target=rclpy.spin, args=(self.node,), daemon=True
+        )
         self.executor_thread.start()
 
     def close(self):
-        if rclpy.ok():
+        if self.node:
             self.node.destroy_node()
+            self.node = None
+        if self._owns_context and rclpy.ok():
             rclpy.shutdown()
         self.executor_thread.join(timeout=2.0)

@@ -1,19 +1,22 @@
-# Paths are expanded by the interface. Nav2 receives the currently selected map.
+# Pusantara Navigation Interface configuration
 workspace: ~/vectra_ws
 maps_directory: ~/vectra_ws/maps
 waypoint_file: ~/vectra_data/pusantara_waypoints.json
-# Leave empty to use the package's built-in RViz config.
 rviz_config: ""
+# Override these paths if the files are in different locations.
+navigation_params_file: ~/vectra_ws/src/pusantara_navigation/config/nav2_params.yaml
+slam_params_file: ~/vectra_ws/config/slam.yaml
+
 processes:
   robot_bringup:
     label: Robot bringup
     command: [ros2, launch, pusantara_bringup, robot.launch.py]
   slam:
     label: SLAM Toolbox
-    command: [ros2, launch, slam_toolbox, online_async_launch.py, slam_params_file:=~/vectra_ws/config/slam.yaml]
+    command: [ros2, launch, slam_toolbox, online_async_launch.py, 'slam_params_file:={slam_params}']
   navigation:
     label: Nav2 navigation
-    command: [ros2, launch, pusantara_navigation, navigation.launch.py, use_sim_time:=False, autostart:=True, 'map:={map_yaml}', params_file:=~/vectra_ws/src/pusantara_navigation/config/nav2_params.yaml]
+    command: [ros2, launch, pusantara_navigation, navigation.launch.py, 'use_sim_time:=False', 'autostart:=True', 'map:={map_yaml}', 'params_file:={params_file}']
   exploration:
     label: Exploration
     command: [ros2, launch, pusantara_exploration, explore.launch.py, start_on_launch:=false]
